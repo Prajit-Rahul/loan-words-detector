@@ -1,0 +1,15 @@
+word,gloss,pos,concept_id,loan_status
+やま,mountain,noun,mountain,non_loan
+みず,water,noun,water,non_loan
+うみ,sea,noun,sea,non_loan
+いえ,house,noun,house,non_loan
+こめ,rice,noun,rice,non_loan
+もり,forest,noun,forest,non_loan
+かわ,river,noun,river,non_loan
+はな,flower,noun,flower,non_loan
+ラジオ,radio,noun,radio,loan
+ホテル,hotel,noun,hotel,loan
+タクシー,taxi,noun,taxi,loan
+カメラ,camera,noun,camera,loan
+ステーション,station,noun,station,loan
+コンピュータ,computer,noun,computer,loan

@@ -1,0 +1,41 @@
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Python cache/build
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# Downloaded/raw artifacts
+project/data/raw/
+data/raw/
+*.whl
+*.tar.gz
+
+# Generated outputs/results
+results*.csv
+project/results*.csv
+outputs/
+
+# Generated dataset slices
+*_500.csv
+*_1500.csv
+*_3000.csv
+*_5k.csv
+*_5K.csv
+
+# Notebooks checkpoints
+.ipynb_checkpoints/

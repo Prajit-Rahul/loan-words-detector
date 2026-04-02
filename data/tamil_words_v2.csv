@@ -1,0 +1,27 @@
+word,gloss,pos,concept_id,loan_status
+குறிஞ்சி,mountain tract,noun,kurinji,non_loan
+முல்லை,forest tract,noun,mullai,non_loan
+மருதம்,farmland tract,noun,marutham,non_loan
+நெய்தல்,seashore tract,noun,neithal,non_loan
+பாலை,arid tract,noun,palai,non_loan
+அகம்,interior theme,noun,akam,non_loan
+புறம்,exterior theme,noun,puram,non_loan
+வேல்,spear,noun,spear,non_loan
+மான்,deer,noun,deer,non_loan
+புலி,tiger,noun,tiger,non_loan
+அறம்,virtue,noun,virtue,non_loan
+புகழ்,fame,noun,fame,non_loan
+மலை,mountain,noun,mountain,non_loan
+நீர்,water,noun,water,non_loan
+கடல்,sea,noun,sea,non_loan
+வீடு,house,noun,house,non_loan
+அரிசி,rice,noun,rice,non_loan
+காடு,forest,noun,forest,non_loan
+நதி,river,noun,river,non_loan
+மலர்,flower,noun,flower,non_loan
+ரேடியோ,radio,noun,radio,loan
+ஹோட்டல்,hotel,noun,hotel,loan
+டாக்ஸி,taxi,noun,taxi,loan
+கேமரா,camera,noun,camera,loan
+ஸ்டேஷன்,station,noun,station,loan
+கம்ப்யூட்டர்,computer,noun,computer,loan

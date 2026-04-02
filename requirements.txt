@@ -1,0 +1,10 @@
+numpy
+pandas
+scikit-learn
+gensim
+epitran
+phonemizer
+rapidfuzz
+panphon
+tqdm
+lingpy
