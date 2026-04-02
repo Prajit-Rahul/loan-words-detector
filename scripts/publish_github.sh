@@ -26,15 +26,18 @@ if ! gh auth status >/dev/null 2>&1; then
   exit 1
 fi
 
+OWNER="$(gh api user -q .login)"
+FULL_REPO="${OWNER}/${REPO_NAME}"
+
 DESC="Production-quality Tamil-Japanese loanword detection engine with phonetic+semantic scoring"
 
 # Create the repo if missing; if it exists, continue.
-if ! gh repo view "${REPO_NAME}" >/dev/null 2>&1; then
+if ! gh repo view "${FULL_REPO}" >/dev/null 2>&1; then
   gh repo create "${REPO_NAME}" --"${VISIBILITY}" --source=. --remote=origin --description "$DESC"
 else
   if ! git remote get-url origin >/dev/null 2>&1; then
-    gh repo set-default "${REPO_NAME}" >/dev/null 2>&1 || true
-    git remote add origin "https://github.com/$(gh api user -q .login)/${REPO_NAME}.git"
+    gh repo set-default "${FULL_REPO}" >/dev/null 2>&1 || true
+    git remote add origin "https://github.com/${FULL_REPO}.git"
   fi
 fi
 
@@ -52,11 +55,11 @@ TOPICS=(
   language-technology
 )
 for t in "${TOPICS[@]}"; do
-  gh repo edit "${REPO_NAME}" --add-topic "$t" || true
+  gh repo edit "${FULL_REPO}" --add-topic "$t" || true
 done
 
 # Push current branch
 CURRENT_BRANCH="$(git branch --show-current)"
 git push -u origin "$CURRENT_BRANCH"
 
-echo "Published to GitHub repo: ${REPO_NAME}"
+echo "Published to GitHub repo: ${FULL_REPO}"
