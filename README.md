@@ -115,6 +115,12 @@ Rebuild internet datasets from source URLs:
 python3 project/scripts/rebuild_public_datasets.py --out-dir project/data --max-tamil 250000
 ```
 
+Publish to GitHub with repository topics/keywords:
+
+```bash
+bash project/scripts/publish_github.sh loan-words-detector public
+```
+
 Default strictness for non-English discovery:
 - `--exclude-english-loans` enabled
 - `--exclude-katakana-words` disabled
