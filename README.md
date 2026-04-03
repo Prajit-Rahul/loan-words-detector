@@ -10,7 +10,7 @@ It now supports two modes:
 
 `nlp`, `computational-linguistics`, `loanword-detection`, `tamil`, `japanese`, `phonetics`, `semantic-similarity`, `cross-lingual`, `etymology`, `language-technology`
 
-## Recruiter Snapshot
+## Project Highlights
 
 - End-to-end NLP pipeline design (data ingestion, feature engineering, ranking, evaluation).
 - Cross-lingual linguistic modeling (Tamil + Japanese phonetic/semantic matching).
