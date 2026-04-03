@@ -10,6 +10,13 @@ It now supports two modes:
 
 `nlp`, `computational-linguistics`, `loanword-detection`, `tamil`, `japanese`, `phonetics`, `semantic-similarity`, `cross-lingual`, `etymology`, `language-technology`
 
+## Recruiter Snapshot
+
+- End-to-end NLP pipeline design (data ingestion, feature engineering, ranking, evaluation).
+- Cross-lingual linguistic modeling (Tamil + Japanese phonetic/semantic matching).
+- Production-minded engineering (modular architecture, tests, reproducibility scripts, GitHub-ready packaging).
+- Scalable experimentation workflow (curated + internet-scale datasets, tunable scoring and filters).
+
 ## What it does
 
 - Loads Tamil and Japanese CSV word lists.
